@@ -1,7 +1,9 @@
 # RS Tuner Chip
 
+**Latest packaged release:** [3.1.3](https://github.com/RealitySucksRP/RealitySucks-TunerChip/releases/latest/download/rs-tunerchip.zip)
+
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7391814"><img src="https://raw.githubusercontent.com/RealitySucksRP/RealitySucks-TunerChip/main/docs/screenshots/preview-1.webp" alt="RS Tuner Chip cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7391814"><img src="docs/images/rs-release-cover.webp" alt="RS Tuner Chip cover preview" width="900"></a>
 </p>
 
 <p align="center">
