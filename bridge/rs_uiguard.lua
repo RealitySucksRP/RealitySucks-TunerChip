@@ -53,8 +53,8 @@ local function uiOwnsInput()
     return state.invOpen == true or state.rsUiOpen == true
 end
 
-RSTCUIKeyGuard = RSTCUIKeyGuard or {}
-RSTCUIKeyGuard.Blocked = uiOwnsInput
+RSBridgeUiGuard = RSBridgeUiGuard or {}
+RSBridgeUiGuard.Blocked = uiOwnsInput
 
 function RegisterKeyMapping(command, description, mapper, key)
     if type(command) == 'string' then

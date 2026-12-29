@@ -1,7 +1,7 @@
 -- =============================================================================
 -- RS FRAMEWORK SHIM -- QBCore / Qbox / ESX, self-contained
 -- =============================================================================
--- Local framework compatibility helpers. No schema or extra setup required.
+-- Drop-in. No external bridge dependency, no MySQL, no schema, no config required.
 --
 -- WHAT IT IS FOR
 -- --------------

@@ -20,6 +20,7 @@ Config.ConsumeRemover   = true
 -- driver, vehicle, routing bucket, class and speed before saving the chip.
 Config.CustomsInstallers = {
     'rs-lscustoms',
+    'rs-mods4whipz',
     'rs-zombielscustoms',
 }
 

@@ -1,8 +1,8 @@
 -- =============================================================================
--- RS TUNER CHIP SERVER ADAPTER -- self-contained framework/inventory helpers
+-- RS TUNER CHIP SERVER BRIDGE -- self-contained framework/inventory adapter
 -- =============================================================================
 -- Owns the server-side compatibility surface for this resource.
--- All compatibility logic is included inside this resource.
+-- No external RS bridge resource is required.
 --
 -- Frameworks: Qbox, QBCore, ESX
 -- Inventory:  ox_inventory when present, otherwise framework inventory

@@ -1,8 +1,8 @@
 -- =============================================================================
--- RS TUNER CHIP CLIENT ADAPTER -- local framework helpers
+-- RS TUNER CHIP CLIENT BRIDGE -- self-contained framework facade
 -- =============================================================================
--- Uses the included RSFramework adapter for framework detection,
--- notifications, and player data.
+-- Uses the vendored RSFramework shim directly. No external RS bridge resource
+-- is required for framework detection, notifications, or player data.
 -- =============================================================================
 
 RSTCBridge = RSTCBridge or {}

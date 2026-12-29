@@ -1,0 +1,3 @@
+-- Legacy compatibility placeholder.
+-- The resource's client bridge now talks directly to the vendored RSFramework
+-- shim, so no secondary fallback layer is required.

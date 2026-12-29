@@ -5,7 +5,7 @@ lua54 'yes'
 name 'rs-tunerchip'
 author 'William Brito - RealitySucksRP'
 description 'Server-authoritative per-vehicle drift chip with smooth stock-relative handling profiles.'
-version '3.1.2'
+version '3.1.3'
 
 shared_scripts {
     '@ox_lib/init.lua',
@@ -16,6 +16,7 @@ client_scripts {
     'bridge/rs_uiguard.lua',
     'bridge/rs_framework.lua',
     'bridge/client.lua',
+    'bridge/rs_minicore_fallback.lua',
     'client.lua'
 }
 
@@ -34,7 +35,7 @@ files {
     'html/assets/*'
 }
 
--- Framework and menu helpers are bundled locally and use ox_lib.
+-- Framework and menu resolve through the resource's built-in bridge / ox_lib.
 dependencies {
     'ox_lib'
 }
